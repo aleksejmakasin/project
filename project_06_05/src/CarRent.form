@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns="http://www.intellij.com/uidesigner/form/" version="1" bind-to-class="CarRent">
+  <grid id="27dc6" binding="Rent" layout-manager="GridLayoutManager" row-count="6" column-count="7" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+    <margin top="0" left="0" bottom="0" right="0"/>
+    <constraints>
+      <xy x="20" y="20" width="968" height="400"/>
+    </constraints>
+    <properties>
+      <background color="-14474203"/>
+      <foreground color="-13224136"/>
+    </properties>
+    <border type="none"/>
+    <children>
+      <component id="c7f2e" class="javax.swing.JLabel" binding="name">
+        <constraints>
+          <grid row="0" column="1" row-span="1" col-span="5" vsize-policy="0" hsize-policy="0" anchor="0" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <font name="Calisto MT" size="65" style="1"/>
+          <foreground color="-4028148"/>
+          <text value="Automobiļu noma"/>
+        </properties>
+      </component>
+      <component id="246fb" class="javax.swing.JComboBox" binding="carType" custom-create="true">
+        <constraints>
+          <grid row="2" column="0" row-span="1" col-span="2" vsize-policy="0" hsize-policy="2" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <background color="-4028148"/>
+          <foreground color="-14474203"/>
+        </properties>
+      </component>
+      <component id="7bbbe" class="javax.swing.JButton" binding="search">
+        <constraints>
+          <grid row="2" column="2" row-span="1" col-span="2" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <background color="-4028148"/>
+          <font name="Arial Black" size="14"/>
+          <foreground color="-14474203"/>
+          <text value="Atrast"/>
+        </properties>
+      </component>
+      <component id="12288" class="javax.swing.JTextField" binding="weight">
+        <constraints>
+          <grid row="2" column="5" row-span="1" col-span="2" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+            <preferred-size width="150" height="-1"/>
+          </grid>
+        </constraints>
+        <properties>
+          <background color="-6781"/>
+        </properties>
+      </component>
+      <component id="cbde5" class="javax.swing.JList" binding="list1" default-binding="true">
+        <constraints>
+          <grid row="3" column="0" row-span="3" col-span="6" vsize-policy="6" hsize-policy="2" anchor="0" fill="3" indent="0" use-parent-layout="false">
+            <preferred-size width="150" height="50"/>
+          </grid>
+        </constraints>
+        <properties>
+          <background color="-6781"/>
+          <model/>
+        </properties>
+      </component>
+      <component id="26d57" class="javax.swing.JLabel" binding="massa">
+        <constraints>
+          <grid row="2" column="4" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <font size="16"/>
+          <foreground color="-4028148"/>
+          <text value="Krāvas massa (kg)"/>
+        </properties>
+      </component>
+      <component id="ce7a4" class="javax.swing.JLabel">
+        <constraints>
+          <grid row="1" column="5" row-span="1" col-span="2" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <font size="16" style="2"/>
+          <foreground color="-1179637"/>
+          <horizontalAlignment value="11"/>
+          <text value="Krāvu var pārvadīt tikai Vans modeļos!"/>
+          <verticalAlignment value="3"/>
+          <verticalTextPosition value="3"/>
+        </properties>
+      </component>
+      <component id="f0ba3" class="javax.swing.JLabel">
+        <constraints>
+          <grid row="1" column="0" row-span="1" col-span="3" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <font size="16"/>
+          <foreground color="-4028148"/>
+          <text value="Izvēlies automobiļu veidu! "/>
+        </properties>
+      </component>
+      <component id="2fd5" class="javax.swing.JLabel" binding="foto1">
+        <constraints>
+          <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <text value=""/>
+        </properties>
+      </component>
+      <component id="50b89" class="javax.swing.JLabel" binding="foto2">
+        <constraints>
+          <grid row="0" column="6" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <text value=""/>
+        </properties>
+      </component>
+      <component id="ba714" class="javax.swing.JButton" binding="start">
+        <constraints>
+          <grid row="4" column="6" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <background color="-4028148"/>
+          <font size="14"/>
+          <foreground color="-14474203"/>
+          <text value="Uzsakts arendu"/>
+        </properties>
+      </component>
+      <component id="bd6a4" class="javax.swing.JLabel" binding="information">
+        <constraints>
+          <grid row="5" column="6" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <font size="16"/>
+          <foreground color="-4028148"/>
+          <text value="Summa:"/>
+        </properties>
+      </component>
+      <component id="d28de" class="javax.swing.JLabel">
+        <constraints>
+          <grid row="1" column="3" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <font size="11" style="2"/>
+          <foreground color="-4028148"/>
+          <text value="(Jā pārskriens ir vairāk nekā 200 000km, auto ir remontā!)"/>
+        </properties>
+      </component>
+    </children>
+  </grid>
+</form>
